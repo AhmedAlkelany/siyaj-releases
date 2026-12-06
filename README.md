@@ -1,53 +1,93 @@
-# 🛡️ Siyaj Cybersecurity Suite (`com.siyaj.security`)
+<div align="center">
 
-**Your Personal SOC, On-Device AI & Mobile Cybersecurity Defense Suite for Android.**
+<img src="./logo.png" alt="Siyaj Cybersecurity Logo" width="128" height="128" />
 
-[![Latest Release](https://img.shields.io/github/v/release/AhmedAlkelany/siyaj-releases?style=flat-square&color=38bdf8)](https://github.com/AhmedAlkelany/siyaj-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-10b981?style=flat-square)](https://siyaj-site.vercel.app)
-[![Architecture](https://img.shields.io/badge/Stack-Flutter%20%7C%20Kotlin%20%7C%20Cloudflare%20Workers%20%7C%20Firebase-0f172a?style=flat-square)](https://siyaj-site.vercel.app)
+# 🛡️ Siyaj — تطبيق سياج للأمن السيبراني
+### Personal SOC & Mobile Cybersecurity Suite for Android & Web
 
-🌐 **Official Website & Direct Download:** [https://siyaj-site.vercel.app](https://siyaj-site.vercel.app)  
-🔒 **Privacy Policy:** [https://siyaj-site.vercel.app/privacy](https://siyaj-site.vercel.app/privacy)
+[![Latest Release](https://img.shields.io/github/v/release/AhmedAlkelany/siyaj-releases?style=for-the-badge&color=00E5FF&label=Latest%20Release)](https://github.com/AhmedAlkelany/siyaj-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AhmedAlkelany/siyaj-releases/total?style=for-the-badge&color=10B981&label=Downloads)](https://github.com/AhmedAlkelany/siyaj-releases/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Web-0F172A?style=for-the-badge&logo=android&logoColor=3DDC84)](https://siyaj-site.vercel.app/)
+[![Website](https://img.shields.io/badge/Official%20Website-siyaj--site.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://siyaj-site.vercel.app/)
 
----
+<p>
+  <a href="https://github.com/AhmedAlkelany/siyaj-releases/releases/latest"><strong>⬇️ Download Latest APK (v2.1.0)</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://siyaj-site.vercel.app/"><strong>🌐 الموقع الرسمي</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://siyaj-site.vercel.app/portal.html"><strong>🖥️ Web Portal</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://siyaj-site.vercel.app/privacy.html"><strong>🔒 سياسة الخصوصية</strong></a>
+</p>
 
-## 📌 Overview
-
-**Siyaj** is an all-in-one Android Blue-Team and personal cybersecurity application built around a **privacy-first, local-first architecture**. It brings enterprise SOC/SIEM concepts—such as real-time alert triage, Magic-Bytes binary inspection, cloud URL sandboxing, and active defense canary traps—directly to mobile users without sacrificing privacy.
-
----
-
-## 🚀 Key Security Modules
-
-- **🛡️ Personal SIEM & App AI Guard:** Locally monitors user-selected messaging and email notifications (WhatsApp, Telegram, Messenger, Gmail, SMS) to detect account takeover alerts, extract attacker IPs/IOCs, and generate instant SOAR containment steps.
-- **🔬 Full Storage Magic-Bytes Scanner:** Native Kotlin scanner that inspects true binary file headers (`EXE_PE`, `ELF`, `DEX`, `ZIP/APK`) across photos, videos, and PDFs to uncover disguised malware and polyglot payloads, paired with one-tap **VirusTotal SHA-256** verification.
-- **🧪 Cloud Zero-Click Safe View Sandbox:** Detonates suspicious URLs inside an isolated **Cloudflare Worker** container with SSRF protection to trace hidden redirect chains, detect forced downloads and credential/OTP phishing forms, and render remote previews without exposing the user's IP.
-- **🎯 Active Defense Canary Traps:** Generates private decoy tracking links that log unauthorized visitor IP, ISP, geolocation, and device/browser fingerprint directly to the owner's private Firestore record.
-- **🧠 On-Device Siyaj-ML & Community Threat Radar:** Evaluates phishing URLs locally in `<1ms` with zero external data transfer, reinforced by anonymized SHA-256 community IOCs.
-- **🔐 Privacy & Endpoint Shields:** 100% local Anti-Clipper (crypto/IBAN clipboard protection), installed-app permission auditing, Wi-Fi/Proxy guard, k-Anonymity breach checks (HIBP/XposedOrNot), and mutual-consent Remote Family Guardian.
+</div>
 
 ---
 
-## 🏗️ Security Architecture & Hardening
+## 🌐 About Siyaj | عن تطبيق سياج
 
-- **Zero Hardcoded Secrets:** All third-party API keys (VirusTotal, AI providers) are isolated inside a Cloudflare Workers proxy (`siyaj-api-proxy`)—verified clean via static APK asset auditing.
-- **RS256 JWT Authentication & Rate Limiting:** Every protected API endpoint (`/ai`, `/vt/url`, `/vt/hash`, `/safe-view`) cryptographically verifies **Firebase ID Tokens** via Google X.509 public certificates and enforces per-user rate limits (`401`/`429`).
-- **Multi-Provider AI Failover:** Resilient AI orchestration supporting **Gemini → Groq → OpenRouter → Claude / OpenAI** fallback.
-- **Least-Privilege Firestore Rules:** Strict UID-scoped access control preventing IDOR across user scans, AI sessions, and Canary Trap hit logs.
-- **Signed Releases & OTA Updates:** Signed with a permanent release keystore (`com.siyaj.security`), distributed via GitHub Releases with public **SHA-256 checksums** and an automated in-app updater backed by `version.json`.
+**Siyaj (تطبيق سياج للأمن السيبراني)** is an all-in-one Android and Web security suite designed to act as a **Personal SOC** in your pocket. Built with **Flutter, Kotlin, Firebase, and Cloudflare Workers & D1 SQL**, Siyaj protects users against phishing links, malicious files, data breaches, spam/scam callers, and unauthorized tracking.
+
+**تطبيق سياج** هو منظومة أمن سيبراني متكاملة لهواتف الأندرويد والويب، تجمع بين فحص الروابط والملفات، غرفة العزل السحابية، كاشف هوية الأرقام المدعوم بقاعدة بيانات SQL، كشف تسريبات البريد وكلمات المرور، درع التخفي والهوية، والمساعد السيبراني الذكي **Siyaj AI**.
 
 ---
 
-## 📥 Installation & Integrity Verification
+## 🚀 Core Security Modules | المميزات والقدرات الأمنية
 
-1. Download the latest signed APK from [siyaj-site.vercel.app](https://siyaj-site.vercel.app) or [GitHub Releases](https://github.com/AhmedAlkelany/siyaj-releases/releases/latest).
-2. *(Optional)* Verify the APK's SHA-256 hash against the official checksum published on the website.
-3. Install directly on Android 8.0+. Future releases update seamlessly over the existing installation.
+| Module | Capability (English) | الوظيفة (بالعربية) |
+| :--- | :--- | :--- |
+| 🔍 **Link & File Scanner** | Real-time phishing detection, VirusTotal lookup, SHA-256 analysis & double-extension trap detection (e.g. `.pdf.apk`). | فحص الروابط والملفات، ربط مباشر مع VirusTotal، وكشف حيل الامتداد المزدوج والملفات الضارة. |
+| 🧪 **Zero-Click Safe View** | Cloud sandbox that follows hidden redirects, flags login/OTP forms, detects anti-bot walls & captures safe previews. | غرفة عزل سحابية تفحص الرابط وتكشف التحويلات الخفية وصفحات التصيد دون فتحه على جهازك. |
+| 📞 **Caller ID (SQL)** | Fast phone number lookup powered by Cloudflare D1 SQL showing carrier, country, community tags & scam alerts. | كاشف هوية الأرقام المدعوم بقاعدة بيانات SQL لمعرفة الشبكة والدولة والأسماء المسجلة وبلاغات الاحتيال. |
+| 🕵️ **Stealth & Alias** | Active defense **Canary Traps** with visitor telemetry + dual-provider **Temp Mail** & quick random alias generator. | **درع التخفي والهوية:** روابط الطُعم لكشف المتطفلين مع إيميل مؤقت متجدد ومولّد هوية عشوائية. |
+| 🔓 **Breach Monitor** | Email leak inspection (XposedOrNot) and local SHA-1 `k-Anonymity` password breach checking (HIBP). | كشف تسريبات البريد الإلكتروني وفحص كلمات المرور محلياً بتقنية `k-Anonymity` دون إرسالها. |
+| 🛡️ **Privacy Shield** | System-level anti-screenshot/recording (`FLAG_SECURE`), Clipboard Hijack Lock & suspicious link alerts. | حماية الشاشة من التصوير والتسجيل (`FLAG_SECURE`)، قفل الحافظة ضد التبديل، وتنبيهات الروابط الفورية. |
+| 🤖 **Siyaj AI Assistant** | Deep cyber analysis for links, messages & attachments with a built-in Incident Emergency Checklist. | مساعد سيبراني ذكي لتحليل الرسائل والروابط والملفات مع قائمة طوارئ الحوادث الفورية. |
 
 ---
 
-## 👤 Author
+## 📦 Download & Integrity Verification | التحميل والتحقق الأمني
 
-**Ahmed Khalfallah (Alkelany)**  
-Cybersecurity & SOC Analyst | Computer Science  
-🔗 GitHub: [@AhmedAlkelany](https://github.com/AhmedAlkelany)
+Always verify the official APK checksum before installing:
+
+| Field | Value |
+| :--- | :--- |
+| **Release Version** | `v2.1.0` (`2.1.0+4` / Build 4) |
+| **APK Filename** | `siyaj-release.apk` |
+| **File Size** | `72 MB` |
+| **SHA-256 Checksum** | `e549c787b72642b6c27f8caf9add057e75b3385cfbe502e0b1987d68648e2042` |
+
+**Verify on Windows (PowerShell):**
+```powershell
+Get-FileHash .\siyaj-release.apk -Algorithm SHA256
+```
+
+**Verify on Linux / macOS:**
+```bash
+sha256sum siyaj-release.apk
+```
+
+---
+
+## 🏗️ Tech Stack & Security Architecture
+
+* **Mobile App:** Flutter & Kotlin (Android Native Services, `FLAG_SECURE`, Intent Handling)
+* **Backend & Edge Proxy:** Cloudflare Workers (Firebase JWT Verification, Rate Limiting, Safe View Engine)
+* **Database:** Cloudflare D1 (SQL) & Firebase Firestore
+* **Threat Intelligence:** VirusTotal API, XposedOrNot, HIBP Pwned Passwords (`k-Anonymity`)
+
+---
+
+## 👨‍💻 Developer & Official Links
+
+Developed and maintained by **Ahmed Khalfallah (Ahmed Alkelany)** — *Tier 1 SOC Analyst & Cybersecurity Specialist*.
+
+* 🌐 **Siyaj Official Website:** [https://siyaj-site.vercel.app](https://siyaj-site.vercel.app)
+* 💼 **Developer Portfolio:** [https://ahmed-khalfallah.vercel.app](https://ahmed-khalfallah.vercel.app)
+* 🔗 **LinkedIn:** [linkedin.com/in/ahmed-alkelany](https://www.linkedin.com/in/ahmed-alkelany)
+
+---
+
+<div align="center">
+  <sub>© Siyaj Cybersecurity Suite — Built for practical digital defense.</sub>
+</div>
